@@ -1,233 +1,93 @@
-# 👋 Γεια σας, I'm Panagiotis! 
+<a href="https://gh.petestech.com">
+  <img src="assets/hero.svg" width="100%" alt="Panagiotis “Peter” Nicolacacos. I automate the boring half of a business by day, and build mesh VPNs, a homelab and TV apps after dark. An animated isometric Greek island that cycles from day to night, where every building is one of my projects.">
+</a>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=300&section=header&text=Welcome%20to%20my%20Profile!&fontSize=50&fontAlignY=40&desc=Full%20Stack%20Developer%20%7C%20Cybersecurity%20Enthusiast%20%7C%20HomeLab%20Expert&descAlignY=60&descAlign=50" />
-</div>
+<p align="center">
+  <a href="https://gh.petestech.com"><img src="assets/btn-portfolio.svg" height="46" alt="portfolio"></a>
+  <a href="https://www.linkedin.com/in/panagiotis-nicolacacos"><img src="assets/btn-linkedin.svg" height="46" alt="linkedin"></a>
+  <a href="https://github.com/Panagiotis1226?tab=repositories"><img src="assets/btn-repos.svg" height="46" alt="all repos"></a>
+</p>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00F7A4&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+%F0%9F%9A%80;Cybersecurity+Enthusiast+%F0%9F%94%92;HomeLab+%26+Self-Hosting+Expert+%F0%9F%96%A5%EF%B8%8F;Always+learning+new+things+%F0%9F%8C%B1;Passionate+about+technology+%E2%9A%A1;Computer+Science+Student+%F0%9F%8E%93;Docker+%26+Containerization+Pro+%F0%9F%90%B3" alt="Typing SVG" />
-</div>
+<p align="center">
+  Γεια σας. Watch the island for a minute: the sun sets, the lights come on, and the lighthouse starts talking to everything else.
+</p>
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-</div>
+<br>
 
-## 🚀 About Me
+<p><img src="assets/banner-builds.svg" width="100%" alt="builds / έργα"></p>
 
-<img align="right" alt="Coding" width="400" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
-
-🎓 **Computer Science Student** from Canada  
-💻 **Full Stack Developer** in the making  
-🔒 **Cybersecurity Enthusiast** with hands-on experience  
-🏠 **HomeLab Expert** - Self-hosting & Infrastructure  
-🐳 **Docker & Containerization** specialist  
-🌱 Currently learning and growing every day  
-⚡ Fun fact: The name "Panagiotis" means "all-holy" in Greek!
-
-<br clear="both"/>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-</div>
-
-## 🛠️ Tech Stack & Skills
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=docker,java,cs,html,css,swift,bash,git,linux,windows,apple,android,firebase,vscode,idea,pycharm,androidstudio,xcode&perline=9" />
-</div>
-
-### 💻 Programming & Development
-<div align="center">
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Shell/Bash](https://img.shields.io/badge/Shell%2FBash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-</div>
-
-### 🔒 Cybersecurity & Operating Systems
+<p align="center">
+  <a href="https://github.com/Panagiotis1226/Head-Control"><img src="assets/card-head.svg" width="49%" alt="Head-Control: the Tailscale admin experience, for your own headscale server. Go, TypeScript, Docker."></a>
+  <a href="https://github.com/Panagiotis1226/OverMesh"><img src="assets/card-light.svg" width="49%" alt="OverMesh: a self-hosted WireGuard mesh VPN, control plane included. Go, WireGuard, gRPC."></a>
+  <a href="https://github.com/Panagiotis1226/Tempo"><img src="assets/card-tempo.svg" width="49%" alt="Tempo Player: a fast IPTV player for Android TV, Fire TV, iPhone and iPad. Kotlin, Swift."></a>
+  <a href="https://github.com/Panagiotis1226/Cin7-Omni-MCP"><img src="assets/card-ops.svg" width="49%" alt="Cin7 Omni: inventory data for AI agents and for data warehouses. MCP, Airbyte, JavaScript."></a>
+  <a href="https://github.com/Panagiotis1226/HomeLab"><img src="assets/card-lab.svg" width="49%" alt="HomeLab: the notes behind my rack, so you can skip my mistakes. Docker, WireGuard, Linux."></a>
+  <a href="https://github.com/Panagiotis1226/folio"><img src="assets/card-folio.svg" width="49%" alt="folio: my home page. No frameworks, no build step, no trackers. HTML, CSS, JS."></a>
+</p>
 
 <details>
-<summary><b>💻 Operating Systems</b></summary>
+<summary><b>The same six, in words</b></summary>
 <br>
-<div align="center">
 
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white)
-![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
-![iOS](https://img.shields.io/badge/iOS-333333?style=for-the-badge&logo=ios&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+- **[Head-Control](https://github.com/Panagiotis1226/Head-Control)**: self-hosted admin console for headscale. The API key stays server-side, every REST operation is wired into the UI, and ACLs get a visual editor that keeps your hand-written comments. One compose file to deploy. AGPL-3.0.
+- **[OverMesh](https://github.com/Panagiotis1226/OverMesh)**: a fully self-hostable WireGuard overlay mesh VPN in the Tailscale / NetBird class. NAT holepunching, a relay that always works as fallback, clients for Linux, macOS and iOS. In progress: hardening and operations.
+- **[Tempo Player](https://github.com/Panagiotis1226/Tempo)**: IPTV player for Android TV and Fire TV with a guide, catch-up and multi-screen; line-ups of tens of thousands of channels open instantly. Also on iPhone and iPad as [Tempo for iOS](https://github.com/Panagiotis1226/Tempo-iOS). Player only, no content.
+- **Cin7 Omni**: an [MCP server](https://github.com/Panagiotis1226/Cin7-Omni-MCP) so an AI agent can ask the inventory questions, and an [Airbyte source connector](https://github.com/Panagiotis1226/Cin7-Omni-Airbyte-Connector) that syncs it into a data warehouse.
+- **[HomeLab](https://github.com/Panagiotis1226/HomeLab)**: guides for Docker containers, WireGuard, Immich and the *arr stack, Minecraft servers, port forwarding and MergeFS.
+- **[folio](https://github.com/Panagiotis1226/folio)**: the site at [gh.petestech.com](https://gh.petestech.com). It has a terminal in it; try `nmap`.
 
-</div>
+How these get built: AI-first, mostly with Claude under my direction. I decide what gets built and I answer for what ships.
+
 </details>
 
-<details>
-<summary><b>🛡️ Security Tools</b></summary>
 <br>
-<div align="center">
 
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge&logo=nmap&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2A2A2A?style=for-the-badge&logo=metasploit&logoColor=white)
-![Bettercap](https://img.shields.io/badge/Bettercap-FF0000?style=for-the-badge&logo=hackaday&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=buffer&logoColor=white)
-![Hashcat](https://img.shields.io/badge/Hashcat-5391FE?style=for-the-badge&logo=hackthebox&logoColor=white)
-![Aircrack-ng](https://img.shields.io/badge/Aircrack--ng-00599C?style=for-the-badge&logo=hackthebox&logoColor=white)
-![Hydra](https://img.shields.io/badge/Hydra-3C873A?style=for-the-badge&logo=hackthebox&logoColor=white)
-![Wifite](https://img.shields.io/badge/Wifite-4B275F?style=for-the-badge&logo=hackthebox&logoColor=white)
-![Wazuh](https://img.shields.io/badge/Wazuh-326CE5?style=for-the-badge&logo=wazuh&logoColor=white)
+<p><img src="assets/banner-dayjob.svg" width="100%" alt="day job / δουλειά"></p>
 
-</div>
-</details>
+<p><img src="assets/dayjob.svg" width="100%" alt="Business Systems and Operations Analyst at Polysleep. Order tracking in Shopify went from about two hours a day by hand to running on its own. Repetitive support tickets go to an AI agent, giving the team hours back every week. Also on autopilot: a morning briefing, order-risk screening, shipment consolidation, stock answers from BigQuery, review replies in English and French, and purchase-order PDFs parsed into spreadsheets."></p>
 
-<details>
-<summary><b>🖥️ Server & Self Hosting</b></summary>
 <br>
-<div align="center">
 
-![Server Hosting](https://img.shields.io/badge/Server_Hosting-FF6C37?style=for-the-badge&logo=server-fault&logoColor=white)
-![Self Hosting](https://img.shields.io/badge/Self_Hosting-3C873A?style=for-the-badge&logo=homeassistant&logoColor=white)
-![Nextcloud](https://img.shields.io/badge/Nextcloud-0082C9?style=for-the-badge&logo=nextcloud&logoColor=white)
-![Pi-Hole](https://img.shields.io/badge/Pi--Hole-96060C?style=for-the-badge&logo=pi-hole&logoColor=white)
-![ProxmoxVE](https://img.shields.io/badge/Proxmox_VE-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
-![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=for-the-badge&logo=wireguard&logoColor=white)
-![Minecraft Server](https://img.shields.io/badge/Minecraft_Server-62B47A?style=for-the-badge&logo=minecraft&logoColor=white)
+<p><img src="assets/banner-homelab.svg" width="100%" alt="homelab / εργαστήριο"></p>
 
-</div>
-</details>
+<p><img src="assets/homelab.svg" width="100%" alt="Homelab topology: internet to an edge router with port forwarding, fanning out to a reverse proxy (Immich and Nextcloud on on-prem storage), a load balancer (Apache containers on Docker Compose) and a game proxy (Minecraft servers and their website). Wazuh SIEM agents watch every endpoint."></p>
 
-<details>
-<summary><b>🛠️ Development Tools & Environments</b></summary>
+<p align="center">
+  Four self-hosted systems at home, always on. When something breaks at 2 a.m., I'm the on-call.
+</p>
+
 <br>
-<div align="center">
 
-![VMware Workstation](https://img.shields.io/badge/VMware_Workstation-607078?style=for-the-badge&logo=vmware&logoColor=white)
-![VMware Fusion](https://img.shields.io/badge/VMware_Fusion-607078?style=for-the-badge&logo=vmware&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visual-studio&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white)
-![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
-![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white)
-![Terminal](https://img.shields.io/badge/Terminal-241F31?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Homebrew](https://img.shields.io/badge/Homebrew-FBB040?style=for-the-badge&logo=homebrew&logoColor=black)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+<p><img src="assets/banner-toolkit.svg" width="100%" alt="toolkit / εργαλεία"></p>
 
-</div>
-</details>
+<p><img src="assets/toolkit.svg" width="100%" alt="Toolkit. Automation and AI: Claude skills, AI agents, MCP servers, prompt engineering, SOP writing, Ollama. Business systems: Shopify, Cin7, ShipStation, Gorgias, BigQuery, Airbyte, Excel, Asana. Infrastructure: Linux, Docker, Proxmox, Nginx, WireGuard, headscale, Wazuh, AWS, GCP. In the repos: Go, TypeScript, Kotlin, Swift, Python, JavaScript, Bash."></p>
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-</div>
+<br>
+<br>
 
-## 🐍 Watch my contributions get eaten by the snake!
+<a href="https://gh.petestech.com/#contact">
+  <img src="assets/contact.svg" width="100%" alt="Got a process that should run itself? Tell me what's eating your team's day.">
+</a>
 
-<div align="center">
+<p align="center">
+  <a href="https://gh.petestech.com/#contact"><img src="assets/btn-portfolio.svg" height="46" alt="portfolio"></a>
+  <a href="https://www.linkedin.com/in/panagiotis-nicolacacos"><img src="assets/btn-linkedin.svg" height="46" alt="linkedin"></a>
+</p>
+
+<p align="center">
+  Open to systems, automation and IT roles, in Montréal or remote.
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Panagiotis1226/Panagiotis1226/output/github-contribution-grid-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Panagiotis1226/Panagiotis1226/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Panagiotis1226/Panagiotis1226/output/github-contribution-grid-snake.svg">
+    <img src="https://raw.githubusercontent.com/Panagiotis1226/Panagiotis1226/output/github-contribution-grid-snake.svg" width="100%" alt="A snake eating my contribution graph">
   </picture>
-</div>
+</p>
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-</div>
+<p><img src="assets/footer.svg" width="100%" alt="ευχαριστώ, thanks for sailing by"></p>
 
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Panagiotis1226&theme=tokyonight" alt="GitHub Stats" />
-  <img height="180em" src="https://streak-stats.demolab.com/?user=Panagiotis1226&theme=tokyonight&hide_border=true&background=0D1117&stroke=00F7A4&ring=00F7A4&fire=00F7A4&currStreakLabel=00F7A4" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Panagiotis1226&theme=tokyonight" alt="Top Languages" />
-  <img height="180em" src="https://github-readme-activity-graph.vercel.app/graph?username=Panagiotis1226&theme=tokyo-night&bg_color=0D1117&color=00F7A4&line=00F7A4&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Panagiotis1226&theme=tokyonight" alt="Profile Summary" />
-</div>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-</div>
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Panagiotis1226&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=2&column=4" alt="GitHub Trophies" />
-</div>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-</div>
-
-## 🎯 Current Focus
-
-<div align="center">
-
-```ascii
-╔══════════════════════════════════════════════════════════════╗
-║  🚀 Building scalable web applications                      ║
-║  🔒 Advancing cybersecurity skills                          ║
-║  🏠 Expanding HomeLab infrastructure                        ║
-║  🐳 Mastering containerization & orchestration              ║
-║  📚 Pursuing Computer Science degree                        ║
-╚══════════════════════════════════════════════════════════════╝
-```
-
-</div>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-</div>
-
-## 🤝 Let's Connect!
-
-<div align="center">
-  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0077B5)](https://www.linkedin.com/in/panagiotis-nicolacacos)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white&labelColor=FF5722)](https://gh.petestech.com)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white&labelColor=100000)](https://github.com/Panagiotis1226)
-</div>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-</div>
-
-## 💡 Random Dev Quote
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
-</div>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-</div>
-
-## 📈 Profile Views & Visitors
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Panagiotis1226&color=00F7A4&style=for-the-badge&label=Profile+Views" alt="Profile Views" />
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=120&section=footer" />
-</div>
-
----
-
-<div align="center">
-  <h3>⭐ Don't forget to star some repositories if you find them interesting! ⭐</h3>
-</div>
+<p align="center">
+  <sub>Παναγιώτης means “all-holy”. Peter is fine.</sub>
+</p>
